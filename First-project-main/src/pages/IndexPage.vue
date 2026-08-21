@@ -11,8 +11,7 @@
 <<<<<<< HEAD
       <q-input color="purp;e" filled v-model="text" label="Label">
 =======
-      <q-input color="teal" filled v-model="text" label="Label (นามสกุล )">
->>>>>>> iss53
+
         <template v-slot:prepend>
           <q-icon name="event" />
         </template>
